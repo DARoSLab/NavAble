@@ -1,0 +1,22 @@
+{
+  "sam3.pt": {
+    "sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+    "bytes": 3450062241
+  },
+  "san-vit-b16_20230906-fd0a7684.pth": {
+    "sha256": "0360d74501575933db4f4bff8b28dfca5649051a94af27688f61078af915cb79",
+    "bytes": 644136889
+  },
+  "model_large.pth": {
+    "sha256": "80722f4b328161aa15d25d278e832a824b72af4486b013f664757ae7cc020f61",
+    "bytes": 2298213993
+  },
+  "sed_convnext_large.pth": {
+    "sha256": "25c2a29837d141459a324883280a9bd0f7e3804cda9c8c1c398f9a25bb32ee0f",
+    "bytes": 1413307001
+  },
+  "yoloe-11m-seg.pt": {
+    "sha256": "785199b7cc75a5f4041dec15782a4b8a4105e5a34d7ffb287a0a10781724c5bd",
+    "bytes": 60276714
+  }
+}

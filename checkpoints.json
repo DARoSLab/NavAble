@@ -1,0 +1,203 @@
+{
+  "repo_id": "NavAble/NeurIPS_2026_BLV",
+  "repo_type": "dataset",
+  "revision": "40573984718b2e77d0bd11b25458b501634ff324",
+  "checkpoints": [
+    {
+      "model": "deeplabv3plus",
+      "recipe": "real_cur_syn",
+      "filename": "navable_deeplabv3plus-real+cur+syn.pth",
+      "sha256": "52fa779d6ed9757d5512464d900a3f0cbfe10fa66a366953821a4af364a5d578",
+      "bytes": 399879563
+    },
+    {
+      "model": "deeplabv3plus",
+      "recipe": "real_cur",
+      "filename": "navable_deeplabv3plus-real+cur.pth",
+      "sha256": "394afc2dee472a130a3b934e891b6fd20ae96dcc2e5aff4cb1da17d58dd1a8c5",
+      "bytes": 512774030
+    },
+    {
+      "model": "deeplabv3plus",
+      "recipe": "real_syn",
+      "filename": "navable_deeplabv3plus-real+syn.pth",
+      "sha256": "3771563d5cdc07908256eb7c90faf150a464f87e736164c395d04b8bbf0ebcf6",
+      "bytes": 283155595
+    },
+    {
+      "model": "deeplabv3plus",
+      "recipe": "real",
+      "filename": "navable_deeplabv3plus-real.pth",
+      "sha256": "0fe9043de63254dd643cb97929a7620441dc40dae40151f43e4d18dea90d67d8",
+      "bytes": 253817675
+    },
+    {
+      "model": "encnet",
+      "recipe": "real_cur_syn",
+      "filename": "navable_encnet-real+cur+syn.pth",
+      "sha256": "bd419a10a3d0a4ad897149bd733d05948461307c5fb6d6dd1b732c93a92a7690",
+      "bytes": 387252613
+    },
+    {
+      "model": "encnet",
+      "recipe": "real_cur",
+      "filename": "navable_encnet-real+cur.pth",
+      "sha256": "be1b0364012157859fd0ad129b2fd609e2b285be01ee6a14d58444efbc327d06",
+      "bytes": 231463941
+    },
+    {
+      "model": "encnet",
+      "recipe": "real_syn",
+      "filename": "navable_encnet-real+syn.pth",
+      "sha256": "644ff1772aabf90b6a2e79b5e824185cfec0b274d2c80dead90fbd8693a46fe9",
+      "bytes": 476390503
+    },
+    {
+      "model": "encnet",
+      "recipe": "real",
+      "filename": "navable_encnet-real.pth",
+      "sha256": "2da17908dbb60054338d3f22b7428ed51787517b0c28e55a71a9ff3c0f21af5f",
+      "bytes": 222881477
+    },
+    {
+      "model": "mask2former",
+      "recipe": "real_cur_syn",
+      "filename": "navable_mask2former-real+cur+syn.pth",
+      "sha256": "5034b4ab1216f4abbb748edf309abbd7829e95ca845a906eeb6b0de8f2dbe3ea",
+      "bytes": 3255852538
+    },
+    {
+      "model": "mask2former",
+      "recipe": "real_cur",
+      "filename": "navable_mask2former-real+cur.pth",
+      "sha256": "9f4dc35d90441f168bd021da951835f22bc6a2b7c290694014b924c90030454f",
+      "bytes": 962033120
+    },
+    {
+      "model": "mask2former",
+      "recipe": "real_syn",
+      "filename": "navable_mask2former-real+syn.pth",
+      "sha256": "edfe290012e8998b2a3b489e971c4f639ff1c1d67235c97222fa3eb17136938a",
+      "bytes": 976461869
+    },
+    {
+      "model": "mask2former",
+      "recipe": "real",
+      "filename": "navable_mask2former-real.pth",
+      "sha256": "80f6854c63a095f4c0a699a248da23e476ce54f41292e255eac6aa7ecf37a579",
+      "bytes": 882653677
+    },
+    {
+      "model": "sam3",
+      "recipe": "real_cur_syn",
+      "filename": "navable_sam3-real+cur+syn.pth",
+      "sha256": "beb52be35d9f876880099eb557ba463521b97cd85752f8a22fb358e6a6558646",
+      "bytes": 3371949809
+    },
+    {
+      "model": "sam3",
+      "recipe": "real_cur",
+      "filename": "navable_sam3-real+cur.pth",
+      "sha256": "268fb4fb43bb166cbe4cad1327633417fee708b39c4d106b8934727d0d1c3137",
+      "bytes": 3371945249
+    },
+    {
+      "model": "sam3",
+      "recipe": "real_syn",
+      "filename": "navable_sam3-real+syn.pth",
+      "sha256": "1425734b00231c1fa1cb5e170d08aa493268053d00303777db5ba1a620fcef55",
+      "bytes": 3371945249
+    },
+    {
+      "model": "sam3",
+      "recipe": "real",
+      "filename": "navable_sam3-real.pth",
+      "sha256": "db5f77b7eab918d6b985ea9631f738107ca62d1b7036e46e22fd2ed7952fc852",
+      "bytes": 3371940689
+    },
+    {
+      "model": "san",
+      "recipe": "real_cur_syn",
+      "filename": "navable_san-vit-b16_real-cur-syn.pth",
+      "sha256": "98e10059a20c73cc23004212bce5363f74ffa88ed0cb361ddbb7444998323a45",
+      "bytes": 650538562
+    },
+    {
+      "model": "san",
+      "recipe": "real_cur",
+      "filename": "navable_san-vit-b16_real-cur.pth",
+      "sha256": "f194622cf6ae066b570b9512d2a018850e6ebf77c455e0570a62496e45a34c29",
+      "bytes": 638428994
+    },
+    {
+      "model": "san",
+      "recipe": "real_syn",
+      "filename": "navable_san-vit-b16_real-syn.pth",
+      "sha256": "a06e01646bc27846e899abe992b47eefc6266b4619e54960cc722d10a546af61",
+      "bytes": 664781890
+    },
+    {
+      "model": "san",
+      "recipe": "real",
+      "filename": "navable_san-vit-b16_real.pth",
+      "sha256": "13cbe05f6efddb751a564eb103ea06cecc1773b959ab79b01906f2773b7b4b85",
+      "bytes": 632702722
+    },
+    {
+      "model": "segformer",
+      "recipe": "real_cur_syn",
+      "filename": "navable_segformer-real+cur+syn.pth",
+      "sha256": "54d9739abf2dd65149e709a6582aa77eec0d973c01168e4f9fa87cb752c10a45",
+      "bytes": 458016407
+    },
+    {
+      "model": "segformer",
+      "recipe": "real_cur",
+      "filename": "navable_segformer-real+cur.pth",
+      "sha256": "d4880c92f5428de36b9422f0359ef08274d8020c61bf8f843800f1af9c9ecc1a",
+      "bytes": 994749043
+    },
+    {
+      "model": "segformer",
+      "recipe": "real_syn",
+      "filename": "navable_segformer-real+syn.pth",
+      "sha256": "3df3f94e3f503a8c7a09ae8115c850e99da4c952ac5f1a84c20e9a524c34548d",
+      "bytes": 355678295
+    },
+    {
+      "model": "segformer",
+      "recipe": "real",
+      "filename": "navable_segformer-real.pth",
+      "sha256": "6af3008de72acbf983232bfb91939598d5dc9d4da312277394eee75468468baa",
+      "bytes": 330875479
+    },
+    {
+      "model": "segman",
+      "recipe": "real_cur_syn",
+      "filename": "navable_segman-real+cur+syn.pth",
+      "sha256": "4ea4cbb35ff6fb3842c67947b3a341ead79b660d33f93ae1951305f037f13c8c",
+      "bytes": 207650144
+    },
+    {
+      "model": "segman",
+      "recipe": "real_cur",
+      "filename": "navable_segman-real+cur.pth",
+      "sha256": "68671c9b2b245eb2037529b96508ba0443486431e7cf4d257c4149703fb3917a",
+      "bytes": 207645116
+    },
+    {
+      "model": "segman",
+      "recipe": "real_syn",
+      "filename": "navable_segman-real+syn.pth",
+      "sha256": "a99eecec58b16f0cc8d5d333586578c1016e19db73e17e8298b388368d6ac412",
+      "bytes": 207645116
+    },
+    {
+      "model": "segman",
+      "recipe": "real",
+      "filename": "navable_segman-real.pth",
+      "sha256": "9b227ec1ee8d8733e479c6cc9c0d3573638f8bcbaaee4196524b24847ed7a964",
+      "bytes": 207639960
+    }
+  ]
+}

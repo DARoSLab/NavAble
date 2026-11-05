@@ -1,0 +1,8 @@
+name: navable-mmseg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+# After creating this environment, follow ../../docs/installation.md for PyTorch,
+# CUDA-matched MMCV, the pinned MMSeg checkout, and requirements-mmseg.txt.

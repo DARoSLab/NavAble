@@ -1,0 +1,20 @@
+diff --git a/mmseg/models/losses/cross_entropy_loss.py b/mmseg/models/losses/cross_entropy_loss.py
+index 988fb789..ff96a13d 100644
+--- a/mmseg/models/losses/cross_entropy_loss.py
++++ b/mmseg/models/losses/cross_entropy_loss.py
+@@ -63,11 +63,12 @@ def cross_entropy(pred,
+ 
+         else:
+             # the average factor should take the class weights into account
+-            label_weights = torch.stack([class_weight[cls] for cls in label
++            safe_label = label.clone()
++            safe_label[label == ignore_index] = 0
++            label_weights = torch.stack([class_weight[cls] for cls in safe_label
+                                          ]).to(device=class_weight.device)
+ 
+-            if avg_non_ignore:
+-                label_weights[label == ignore_index] = 0
++            label_weights[label == ignore_index] = 0
+             avg_factor = label_weights.sum()
+ 
+     if weight is not None:

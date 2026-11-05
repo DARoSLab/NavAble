@@ -1,0 +1,62 @@
+[
+  {
+    "model": "inference-deeplabv3plus",
+    "differing_pixels": 0,
+    "pixels": 2073600
+  },
+  {
+    "model": "inference-encnet",
+    "differing_pixels": 0,
+    "pixels": 2073600
+  },
+  {
+    "model": "inference-mask2former",
+    "differing_pixels": 0,
+    "pixels": 2073600
+  },
+  {
+    "model": "inference-segformer",
+    "differing_pixels": 0,
+    "pixels": 2073600
+  },
+  {
+    "model": "inference-san",
+    "differing_pixels": 0,
+    "pixels": 2073600
+  },
+  {
+    "model": "san-zs",
+    "differing_pixels": 16,
+    "pixels": 2073600
+  },
+  {
+    "model": "segman",
+    "differing_pixels": 0,
+    "pixels": 2073600
+  },
+  {
+    "model": "catseg",
+    "differing_pixels": 1,
+    "pixels": 2073600
+  },
+  {
+    "model": "sed",
+    "differing_pixels": 2,
+    "pixels": 2073600
+  },
+  {
+    "model": "yoloe",
+    "differing_pixels": 0,
+    "pixels": 2073600
+  },
+  {
+    "model": "sam3",
+    "differing_pixels": 0,
+    "pixels": 2073600
+  },
+  {
+    "model": "sam3-zs",
+    "differing_pixels": 0,
+    "pixels": 2073600
+  }
+]

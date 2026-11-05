@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use NavAble, please cite our paper."
+title: "NavAble: A Large-Scale Dataset and Synthetic Data Generation Pipeline for Blind Navigation"
+type: software
+license: MIT
+url: "https://guidedogrobot-navable.github.io/"
+repository-code: "https://github.com/DARoSLab/NavAble"
+authors: &navable_authors
+  - family-names: Hwang
+    given-names: Hochul
+  - family-names: Monon
+    given-names: Jahir Sadik
+  - family-names: Yang
+    given-names: Soowan
+  - family-names: Patel
+    given-names: Shiven Umeshbhai
+  - family-names: Nguyen
+    given-names: Anh Nhat Hong
+  - family-names: Nguyen
+    given-names: Kien
+  - family-names: Garg
+    given-names: Keshav
+  - family-names: Gage
+    given-names: Dylan
+  - family-names: Hordofaa
+    given-names: Duretti
+  - family-names: Anjna
+    given-names: Anshu
+  - family-names: Ohn-Bar
+    given-names: Eshed
+  - family-names: Kim
+    given-names: Donghyun
+preferred-citation:
+  type: conference-paper
+  title: "NavAble: A Large-Scale Dataset and Synthetic Data Generation Pipeline for Blind Navigation"
+  authors: *navable_authors
+  year: 2026
+  collection-title: "Advances in Neural Information Processing Systems"
+  url: "https://neurips.cc/virtual/2026/loc/sydney/poster/138983"

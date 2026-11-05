@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "navable-teaser.jpg",
+    "source": "https://guidedogrobot-navable.github.io/static/images/navable-teaser.jpg",
+    "bytes": 97259,
+    "sha256": "36d79554359a5c44d3afe31985cf92c5921b6cf970470e444cfbd9112a8920e0"
+  },
+  {
+    "filename": "data-curation.png",
+    "source": "https://guidedogrobot-navable.github.io/static/images/data-curation.png",
+    "bytes": 581942,
+    "sha256": "5cc973e91284794e7f7fc3df0b9c2d98f57ab8876d0c62ebf4d3476c7ae47089"
+  },
+  {
+    "filename": "generation-pipeline.png",
+    "source": "https://guidedogrobot-navable.github.io/static/images/generation-pipeline.png",
+    "bytes": 436112,
+    "sha256": "98f313ff3c40c6c65ecb9bea526b8df840429949208df50644553cf4e01d5d46"
+  },
+  {
+    "filename": "robot-evaluation.png",
+    "source": "https://guidedogrobot-navable.github.io/static/images/robot-evaluation.png",
+    "bytes": 922596,
+    "sha256": "7add9d19055132660a87aefc658fc8ba738278239ebb5b864d061cb979e70e85"
+  }
+]

@@ -1,0 +1,13 @@
+# Install PyTorch and compiled MMCV separately as described in docs/installation.md.
+numpy==1.26.4
+scipy==1.11.4
+opencv-python==4.10.0.84
+Pillow>=10,<12
+mmengine==0.10.7
+mmdet==3.3.0
+ftfy>=6,<7
+regex
+prettytable>=3,<4
+pycocotools>=2.0.7,<3
+huggingface_hub>=0.23
+matplotlib>=3.7,<4
